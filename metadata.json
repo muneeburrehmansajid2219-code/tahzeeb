@@ -1,0 +1,6 @@
+{
+  "name": "Tahzeeb - Bakery & Restaurant",
+  "description": "A premium, modern, luxury responsive website for Tahzeeb Bakery & Restaurant featuring fresh cakes, gourmet food, online ordering, and interactive menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
